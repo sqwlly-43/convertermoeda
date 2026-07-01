@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <script src="script.js"></script>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="geral">
+        <h2>Conversor de Moeda</h2>
+        <select id="txtopcao">
+            <option value="0">0 - Selecione a Moeda</option>
+            <option value="1">1 - Real para Dólar</option>
+            <option value="2">2 - Real para Euro</option>
+        </select>
+
+        <input type="number" placeholder="Informe seu valor em Real" id="txtvalor">
+
+        <button onclick="converter()">Converter</button>
+
+        <div id="resultado"></div>
+
+    </div>
+</body>
+</html>
